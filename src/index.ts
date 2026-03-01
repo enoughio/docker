@@ -4,6 +4,8 @@ import { User } from './db';
 const app: Express = express();
 const port: number = 3000;
 
+
+
 app.use(express.json());
 
 // Endpoint to create a user
